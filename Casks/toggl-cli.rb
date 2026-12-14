@@ -6,25 +6,25 @@ cask "toggl-cli" do
     end
   end
 
-  version "0.27.1"
+  version "0.27.2"
 
   on_macos do
     on_arm do
-      sha256 "2123cfdb72f96dcca1c28f71dd3b8746db5430660965f125fe0b6a9286613aa1"
+      sha256 "d03459914543e1d497d4103d11e636f055a938c70fdc744f0639bc8ac209c83f"
       url "https://github.com/ville6000/toggl-cli/releases/download/v#{version}/toggl-cli_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "1a4c9c2db917f53fd2cf119c925a4b28902af3d42bdfbf9d4fc43376ad1537cb"
+      sha256 "29d9e2f84d4f69b0d39d960b533acb7016586468d9f10a57590c2d5e1445f363"
       url "https://github.com/ville6000/toggl-cli/releases/download/v#{version}/toggl-cli_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1e3f0513204fbe879523f740df617140f0a03c4e33d48fb019a2ff8d64a2a243"
+      sha256 "dd79d3564d559a3835ecf3deeb10a303bc5cb4a1d2761496b8d29a9d0f34da8c"
       url "https://github.com/ville6000/toggl-cli/releases/download/v#{version}/toggl-cli_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d5f0d4073a12c645767850072b48c4ea5cc4c42afca95b95f154a92722014603"
+      sha256 "0fbf067b780f6b829da10376376113f7b4939e9253f3c8b9da9db6937bd1f0c3"
       url "https://github.com/ville6000/toggl-cli/releases/download/v#{version}/toggl-cli_linux_amd64.tar.gz"
     end
   end
