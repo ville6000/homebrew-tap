@@ -9,25 +9,25 @@ cask "tfs" do
     end
   end
 
-  version "0.22.1"
+  version "0.23.0"
 
   on_macos do
     on_arm do
-      sha256 "8d710d7f8e6018b11750f98d056108608bc2e47a9f285027d23dd39920d49d73"
+      sha256 "d183a92db2f9ad4e155cf9891e58ed95c391a6a0b4cdf3ccd91f1961aba2ca71"
       url "https://github.com/ville6000/tfs/releases/download/v#{version}/tfs_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e8fa2a557ad143381862db4c5c6b4a2237faa05f6c13da95a1f2c0d8cb2f3485"
+      sha256 "10cc52b833cdaf5ebd88de8d77353fc38d09cf026f29ca17bb16f8636b1caefe"
       url "https://github.com/ville6000/tfs/releases/download/v#{version}/tfs_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "235f3e951d7c41a46c8f5135d20f40a4d3e4f32014e534f2fc51f09d5955b0fe"
+      sha256 "d3236e791bf62ad92f2abc4ccc8e3d80bd7b91043aee391e4b4641eac4fa9c56"
       url "https://github.com/ville6000/tfs/releases/download/v#{version}/tfs_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "e485d650540671e5f528c31f72c4242ccc1caa2858ba5e4b9dd169434b074bc2"
+      sha256 "fe59dc755eb4df3d61f21e67b85d136f7f86b18972d34a659891c3bd255d234d"
       url "https://github.com/ville6000/tfs/releases/download/v#{version}/tfs_linux_amd64.tar.gz"
     end
   end
